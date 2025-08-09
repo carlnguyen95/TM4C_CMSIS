@@ -1,0 +1,6 @@
+"./main.obj"
+"./sc4e129bnczad_startup_ccs.obj"
+"../sc4e129bnczad.cmd"
+-llibc.a
+-l"/home/huannc/ti/TivaWare/driverlib/ccs/Debug/driverlib.lib"
+-llibcmsis_drivers.a

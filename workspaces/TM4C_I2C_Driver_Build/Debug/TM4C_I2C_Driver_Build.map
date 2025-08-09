@@ -1,0 +1,437 @@
+******************************************************************************
+                  TI ARM Linker Unix v20.2.7                   
+******************************************************************************
+>> Linked Thu Feb 20 22:52:00 2025
+
+OUTPUT FILE NAME:   <TM4C_I2C_Driver_Build.out>
+ENTRY POINT SYMBOL: "_c_int00_noargs"  address: 00001a45
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  FLASH                 00000000   00040000  00001dbe  0003e242  R  X
+  SRAM                  20000000   00008000  00000e8e  00007172  RW X
+
+
+SEGMENT ALLOCATION MAP
+
+run origin  load origin   length   init length attrs members
+----------  ----------- ---------- ----------- ----- -------
+00000000    00000000    00001dc0   00001dc0    r-x
+  00000000    00000000    0000026c   0000026c    r-- .intvecs
+  0000026c    0000026c    00001890   00001890    r-x .text
+  00001afc    00001afc    000000ea   000000ea    r-- .const
+  00001be8    00001be8    0000013c   0000013c    r-x .text.SysCtlClockGet
+  00001d24    00001d24    0000006c   0000006c    r-- .rodata.g_pui32Xtals
+  00001d90    00001d90    00000030   00000030    r-- .cinit
+20000000    20000000    00000e90   00000000    rw-
+  20000000    20000000    00000a7e   00000000    rw- .bss
+  20000a80    20000a80    00000200   00000000    rw- .stack
+  20000c80    20000c80    00000200   00000000    rw- .sysmem
+  20000e80    20000e80    00000010   00000000    rw- .data
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.intvecs   0    00000000    0000026c     
+                  00000000    0000026c     tm4c123gh6pm_startup_ccs.obj (.intvecs)
+
+.text      0    0000026c    00001890     
+                  0000026c    00000bf0     libcmsis_drivers.a : Driver_I2C.obj (.text)
+                  00000e5c    00000520                        : Driver_GPIO.obj (.text)
+                  0000137c    0000017c     main.obj (.text)
+                  000014f8    00000134     libcmsis_drivers.a : Driver_Interrupt.obj (.text)
+                  0000162c    00000100     rtsv7M4_T_le_v4SPD16_eabi.lib : memory.c.obj (.text:aligned_alloc)
+                  0000172c    000000e4                                   : memory.c.obj (.text:free)
+                  00001810    0000009c                                   : memcpy_t2.asm.obj (.text)
+                  000018ac    0000007a                                   : memset_t2.asm.obj (.text)
+                  00001926    00000002                                   : _lock.c.obj (.text:_nop)
+                  00001928    00000070                                   : memory.c.obj (.text:split)
+                  00001998    00000068                                   : copy_decompress_lzss.c.obj (.text:decompress:lzss:__TI_decompress_lzss)
+                  00001a00    00000044                                   : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit:__TI_auto_init_nobinit_nopinit)
+                  00001a44    00000034                                   : boot_cortex_m.c.obj (.text:_c_int00_noargs:_c_int00_noargs)
+                  00001a78    00000028                                   : memory.c.obj (.text:free_list_insert)
+                  00001aa0    0000001c                                   : memory.c.obj (.text:free_list_remove)
+                  00001abc    0000000e                                   : copy_decompress_none.c.obj (.text:decompress:none:__TI_decompress_none)
+                  00001aca    0000000c                                   : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init)
+                  00001ad6    0000000c     tm4c123gh6pm_startup_ccs.obj (.text)
+                  00001ae2    00000008     rtsv7M4_T_le_v4SPD16_eabi.lib : memory.c.obj (.text:malloc)
+                  00001aea    00000004                                   : pre_init.c.obj (.text:_system_pre_init)
+                  00001aee    00000004                                   : exit.c.obj (.text:abort:abort)
+                  00001af2    00000002     --HOLE-- [fill = 0]
+                  00001af4    00000008     libdriver.a : sysctl.o (.tramp.SysCtlClockGet.1)
+
+.const     0    00001afc    000000ea     
+                  00001afc    00000056     libcmsis_drivers.a : Driver_I2C.obj (.const:Driver_I2C0)
+                  00001b52    00000040                        : Driver_GPIO.obj (.const:Driver_GPIO_A)
+                  00001b92    00000040                        : Driver_GPIO.obj (.const:Driver_GPIO_B)
+                  00001bd2    00000014                        : Driver_Interrupt.obj (.const:Driver_Interrupt)
+
+.cinit     0    00001d90    00000030     
+                  00001d90    0000000c     (.cinit..data.load) [load image, compression = lzss]
+                  00001d9c    0000000c     (__TI_handler_table)
+                  00001da8    00000008     (.cinit..bss.load) [load image, compression = zero_init]
+                  00001db0    00000010     (__TI_cinit_table)
+
+.init_array 
+*          0    00000000    00000000     UNINITIALIZED
+
+.bss       0    20000000    00000a7e     UNINITIALIZED
+                  20000000    00000400     (.common:ui16DesTbl)
+                  20000400    00000400     (.common:ui16SrcTbl)
+                  20000800    0000026c     libcmsis_drivers.a : Driver_Interrupt.obj (.bss:pRamVTbl)
+                  20000a6c    00000012                        : Driver_I2C.obj (.bss:Driver_I2C0_Cfg)
+
+.stack     0    20000a80    00000200     UNINITIALIZED
+                  20000a80    00000004     rtsv7M4_T_le_v4SPD16_eabi.lib : boot_cortex_m.c.obj (.stack)
+                  20000a84    000001fc     --HOLE--
+
+.sysmem    0    20000c80    00000200     UNINITIALIZED
+                  20000c80    00000010     rtsv7M4_T_le_v4SPD16_eabi.lib : memory.c.obj (.sysmem)
+                  20000c90    000001f0     --HOLE--
+
+.data      0    20000e80    00000010     UNINITIALIZED
+                  20000e80    00000008     rtsv7M4_T_le_v4SPD16_eabi.lib : _lock.c.obj (.data:$O1$$)
+                  20000e88    00000008                                   : memory.c.obj (.data:$O1$$)
+
+__llvm_prf_cnts 
+*          0    20000000    00000000     UNINITIALIZED
+
+.text.SysCtlClockGet 
+*          0    00001be8    0000013c     
+                  00001be8    0000013c     libdriver.a : sysctl.o (.text.SysCtlClockGet)
+
+.rodata.g_pui32Xtals 
+*          0    00001d24    0000006c     
+                  00001d24    0000006c     libdriver.a : sysctl.o (.rodata.g_pui32Xtals)
+
+MODULE SUMMARY
+
+       Module                         code   ro data   rw data
+       ------                         ----   -------   -------
+    ./
+       main.obj                       380    0         2048   
+       tm4c123gh6pm_startup_ccs.obj   12     620       0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         392    620       2048   
+                                                              
+    /home/huannc/ti/TivaWare/CMSIS_Drivers/ccs/Debug/libcmsis_drivers.a
+       Driver_I2C.obj                 3056   86        18     
+       Driver_GPIO.obj                1312   128       0      
+       Driver_Interrupt.obj           308    20        620    
+    +--+------------------------------+------+---------+---------+
+       Total:                         4676   234       638    
+                                                              
+    /home/huannc/ti/TivaWare/driverlib/gcc/libdriver.a
+       sysctl.o                       324    108       0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         324    108       0      
+                                                              
+    /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/lib/rtsv7M4_T_le_v4SPD16_eabi.lib
+       memory.c.obj                   672    0         8      
+       memcpy_t2.asm.obj              156    0         0      
+       memset_t2.asm.obj              122    0         0      
+       copy_decompress_lzss.c.obj     104    0         0      
+       autoinit.c.obj                 68     0         0      
+       boot_cortex_m.c.obj            52     0         0      
+       copy_decompress_none.c.obj     14     0         0      
+       copy_zero_init.c.obj           12     0         0      
+       _lock.c.obj                    2      0         8      
+       exit.c.obj                     4      0         0      
+       pre_init.c.obj                 4      0         0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         1210   0         16     
+                                                              
+       Heap:                          0      0         512    
+       Stack:                         0      0         512    
+       Linker Generated:              0      48        0      
+    +--+------------------------------+------+---------+---------+
+       Grand Total:                   6602   1010      3726   
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 00001db0 records: 2, size/record: 8, table size: 16
+	.data: load addr=00001d90, load size=0000000c bytes, run addr=20000e80, run size=00000010 bytes, compression=lzss
+	.bss: load addr=00001da8, load size=00000008 bytes, run addr=20000000, run size=00000a7e bytes, compression=zero_init
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 00001d9c records: 3, size/record: 4, table size: 12
+	index: 0, handler: __TI_decompress_lzss
+	index: 1, handler: __TI_decompress_none
+	index: 2, handler: __TI_zero_init
+
+
+FAR CALL TRAMPOLINES
+
+callee name               trampoline name
+   callee addr  tramp addr   call addr  call info
+--------------  -----------  ---------  ----------------
+SysCtlClockGet            $Tramp$TT$S$$SysCtlClockGet
+   00001be9     00001af4     0000094a   libcmsis_drivers.a : Driver_I2C.obj (.text)
+
+[1 trampolines]
+[1 trampoline calls]
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+address   name                          
+-------   ----                          
+00001aef  C$$EXIT                       
+00001b52  Driver_GPIO_A                 
+00001b92  Driver_GPIO_B                 
+00001afc  Driver_I2C0                   
+00001bd2  Driver_Interrupt              
+00001409  I2C_Configure                 
+000014f9  IntDefaultHandler             
+00001ad7  ResetISR                      
+00001be9  SysCtlClockGet                
+00000ea9  TM4C_GPIO_Config              
+00000e5d  TM4C_GPIO_Config_Init         
+00001165  TM4C_GPIO_GetInput            
+00001341  TM4C_GPIO_GetIntStatus        
+00000f2b  TM4C_GPIO_Initialize          
+00001359  TM4C_GPIO_IntClear            
+0000121d  TM4C_GPIO_IntConfig           
+000012e9  TM4C_GPIO_IntDisable          
+000012b3  TM4C_GPIO_IntEnable           
+00001319  TM4C_GPIO_IntRegister         
+0000132f  TM4C_GPIO_IntUnregister       
+0000137d  TM4C_GPIO_MspInit             
+00000f51  TM4C_GPIO_SetDirection        
+00001115  TM4C_GPIO_SetOutput           
+00001195  TM4C_GPIO_SetPinAltType       
+00001021  TM4C_GPIO_SetPinType          
+00000f8b  TM4C_GPIO_SetStrength         
+000002ad  TM4C_I2C_CfgDeinit            
+0000028d  TM4C_I2C_CfgInit              
+000002c1  TM4C_I2C_CfgSize              
+000006d9  TM4C_I2C_CmdLstAppend         
+00000347  TM4C_I2C_CmdLstDel            
+00000907  TM4C_I2C_Deinitialize         
+0000027f  TM4C_I2C_InitCfgDeinit        
+0000026f  TM4C_I2C_InitCfgInit          
+00000897  TM4C_I2C_Initialize           
+00000cc5  TM4C_I2C_IntRegister          
+00000cdf  TM4C_I2C_IntUnregister        
+000006bb  TM4C_I2C_MasterDataGet        
+00000679  TM4C_I2C_MasterDataPut        
+00000da9  TM4C_I2C_MasterGetIntStatus   
+00000b33  TM4C_I2C_MasterGetStatus      
+00000dfb  TM4C_I2C_MasterIntClear       
+00000d1d  TM4C_I2C_MasterIntDisable     
+00000cf1  TM4C_I2C_MasterIntEnable      
+00000ba3  TM4C_I2C_MasterRead           
+00000be7  TM4C_I2C_MasterRunCmdLst      
+000003d7  TM4C_I2C_MasterSetSlvAddr     
+00000425  TM4C_I2C_MasterSetXferCmd     
+00000b61  TM4C_I2C_MasterWrite          
+00001389  TM4C_I2C_MspInit              
+00000329  TM4C_I2C_PackCmd              
+000002c5  TM4C_I2C_PackInitCfg          
+000002f7  TM4C_I2C_PackMstXferCfg       
+0000038b  TM4C_I2C_PackSlvCfg           
+00000373  TM4C_I2C_PackSlvXferCfg       
+00000935  TM4C_I2C_SetConfig            
+0000074b  TM4C_I2C_SetXfer              
+00000877  TM4C_I2C_SlaveDataGet         
+0000084f  TM4C_I2C_SlaveDataPut         
+00000dd1  TM4C_I2C_SlaveGetIntStatus    
+00000c59  TM4C_I2C_SlaveGetStatus       
+00000e25  TM4C_I2C_SlaveIntClear        
+00000d79  TM4C_I2C_SlaveIntDisable      
+00000d49  TM4C_I2C_SlaveIntEnable       
+00000cb9  TM4C_I2C_SlaveRead            
+00000c79  TM4C_I2C_SlaveWrite           
+00001557  TM4C_PERIPH_IntDisable        
+000014fb  TM4C_PERIPH_IntEnable         
+000015ad  TM4C_PERIPH_IntRegister       
+00001605  TM4C_PERIPH_IntUnregister     
+00001429  UART_Configure                
+20000c80  __STACK_END                   
+00000200  __STACK_SIZE                  
+20000c80  __STACK_TOP                   
+00000200  __SYSMEM_SIZE                 
+00001db0  __TI_CINIT_Base               
+00001dc0  __TI_CINIT_Limit              
+00001d9c  __TI_Handler_Table_Base       
+00001da8  __TI_Handler_Table_Limit      
+00001a01  __TI_auto_init_nobinit_nopinit
+00001999  __TI_decompress_lzss          
+00001abd  __TI_decompress_none          
+ffffffff  __TI_pprof_out_hndl           
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+00000000  __TI_static_base__            
+00001acb  __TI_zero_init                
+000018ad  __aeabi_memclr                
+000018ad  __aeabi_memclr4               
+000018ad  __aeabi_memclr8               
+00001811  __aeabi_memcpy                
+00001811  __aeabi_memcpy4               
+00001811  __aeabi_memcpy8               
+000018af  __aeabi_memset                
+000018af  __aeabi_memset4               
+000018af  __aeabi_memset8               
+ffffffff  __binit__                     
+ffffffff  __c_args__                    
+UNDEFED   __mpu_init                    
+20000a80  __stack                       
+20000000  __start___llvm_prf_cnts       
+20000000  __stop___llvm_prf_cnts        
+00001a45  _c_int00_noargs               
+20000e80  _lock                         
+00001927  _nop                          
+20000c80  _sys_memory                   
+UNDEFED   _system_post_cinit            
+00001aeb  _system_pre_init              
+20000e84  _unlock                       
+00001aef  abort                         
+0000162d  aligned_alloc                 
+ffffffff  binit                         
+0000172d  free                          
+00000000  g_pfnVectors                  
+0000142b  main                          
+00001ae3  malloc                        
+0000162d  memalign                      
+00001811  memcpy                        
+000018b5  memset                        
+20000000  ui16DesTbl                    
+20000400  ui16SrcTbl                    
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+address   name                          
+-------   ----                          
+00000000  __TI_static_base__            
+00000000  g_pfnVectors                  
+00000200  __STACK_SIZE                  
+00000200  __SYSMEM_SIZE                 
+0000026f  TM4C_I2C_InitCfgInit          
+0000027f  TM4C_I2C_InitCfgDeinit        
+0000028d  TM4C_I2C_CfgInit              
+000002ad  TM4C_I2C_CfgDeinit            
+000002c1  TM4C_I2C_CfgSize              
+000002c5  TM4C_I2C_PackInitCfg          
+000002f7  TM4C_I2C_PackMstXferCfg       
+00000329  TM4C_I2C_PackCmd              
+00000347  TM4C_I2C_CmdLstDel            
+00000373  TM4C_I2C_PackSlvXferCfg       
+0000038b  TM4C_I2C_PackSlvCfg           
+000003d7  TM4C_I2C_MasterSetSlvAddr     
+00000425  TM4C_I2C_MasterSetXferCmd     
+00000679  TM4C_I2C_MasterDataPut        
+000006bb  TM4C_I2C_MasterDataGet        
+000006d9  TM4C_I2C_CmdLstAppend         
+0000074b  TM4C_I2C_SetXfer              
+0000084f  TM4C_I2C_SlaveDataPut         
+00000877  TM4C_I2C_SlaveDataGet         
+00000897  TM4C_I2C_Initialize           
+00000907  TM4C_I2C_Deinitialize         
+00000935  TM4C_I2C_SetConfig            
+00000b33  TM4C_I2C_MasterGetStatus      
+00000b61  TM4C_I2C_MasterWrite          
+00000ba3  TM4C_I2C_MasterRead           
+00000be7  TM4C_I2C_MasterRunCmdLst      
+00000c59  TM4C_I2C_SlaveGetStatus       
+00000c79  TM4C_I2C_SlaveWrite           
+00000cb9  TM4C_I2C_SlaveRead            
+00000cc5  TM4C_I2C_IntRegister          
+00000cdf  TM4C_I2C_IntUnregister        
+00000cf1  TM4C_I2C_MasterIntEnable      
+00000d1d  TM4C_I2C_MasterIntDisable     
+00000d49  TM4C_I2C_SlaveIntEnable       
+00000d79  TM4C_I2C_SlaveIntDisable      
+00000da9  TM4C_I2C_MasterGetIntStatus   
+00000dd1  TM4C_I2C_SlaveGetIntStatus    
+00000dfb  TM4C_I2C_MasterIntClear       
+00000e25  TM4C_I2C_SlaveIntClear        
+00000e5d  TM4C_GPIO_Config_Init         
+00000ea9  TM4C_GPIO_Config              
+00000f2b  TM4C_GPIO_Initialize          
+00000f51  TM4C_GPIO_SetDirection        
+00000f8b  TM4C_GPIO_SetStrength         
+00001021  TM4C_GPIO_SetPinType          
+00001115  TM4C_GPIO_SetOutput           
+00001165  TM4C_GPIO_GetInput            
+00001195  TM4C_GPIO_SetPinAltType       
+0000121d  TM4C_GPIO_IntConfig           
+000012b3  TM4C_GPIO_IntEnable           
+000012e9  TM4C_GPIO_IntDisable          
+00001319  TM4C_GPIO_IntRegister         
+0000132f  TM4C_GPIO_IntUnregister       
+00001341  TM4C_GPIO_GetIntStatus        
+00001359  TM4C_GPIO_IntClear            
+0000137d  TM4C_GPIO_MspInit             
+00001389  TM4C_I2C_MspInit              
+00001409  I2C_Configure                 
+00001429  UART_Configure                
+0000142b  main                          
+000014f9  IntDefaultHandler             
+000014fb  TM4C_PERIPH_IntEnable         
+00001557  TM4C_PERIPH_IntDisable        
+000015ad  TM4C_PERIPH_IntRegister       
+00001605  TM4C_PERIPH_IntUnregister     
+0000162d  aligned_alloc                 
+0000162d  memalign                      
+0000172d  free                          
+00001811  __aeabi_memcpy                
+00001811  __aeabi_memcpy4               
+00001811  __aeabi_memcpy8               
+00001811  memcpy                        
+000018ad  __aeabi_memclr                
+000018ad  __aeabi_memclr4               
+000018ad  __aeabi_memclr8               
+000018af  __aeabi_memset                
+000018af  __aeabi_memset4               
+000018af  __aeabi_memset8               
+000018b5  memset                        
+00001927  _nop                          
+00001999  __TI_decompress_lzss          
+00001a01  __TI_auto_init_nobinit_nopinit
+00001a45  _c_int00_noargs               
+00001abd  __TI_decompress_none          
+00001acb  __TI_zero_init                
+00001ad7  ResetISR                      
+00001ae3  malloc                        
+00001aeb  _system_pre_init              
+00001aef  C$$EXIT                       
+00001aef  abort                         
+00001afc  Driver_I2C0                   
+00001b52  Driver_GPIO_A                 
+00001b92  Driver_GPIO_B                 
+00001bd2  Driver_Interrupt              
+00001be9  SysCtlClockGet                
+00001d9c  __TI_Handler_Table_Base       
+00001da8  __TI_Handler_Table_Limit      
+00001db0  __TI_CINIT_Base               
+00001dc0  __TI_CINIT_Limit              
+20000000  __start___llvm_prf_cnts       
+20000000  __stop___llvm_prf_cnts        
+20000000  ui16DesTbl                    
+20000400  ui16SrcTbl                    
+20000a80  __stack                       
+20000c80  __STACK_END                   
+20000c80  __STACK_TOP                   
+20000c80  _sys_memory                   
+20000e80  _lock                         
+20000e84  _unlock                       
+ffffffff  __TI_pprof_out_hndl           
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+ffffffff  __binit__                     
+ffffffff  __c_args__                    
+ffffffff  binit                         
+UNDEFED   __mpu_init                    
+UNDEFED   _system_post_cinit            
+
+[121 symbols]

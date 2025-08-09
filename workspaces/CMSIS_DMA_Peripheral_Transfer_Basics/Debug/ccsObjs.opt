@@ -1,0 +1,9 @@
+"./main.obj"
+"./tm4c123gh6pm_startup_ccs.obj"
+"./simple_drivers/simple_gpio.obj"
+"./simple_drivers/simple_interrupt.obj"
+"./simple_drivers/simple_uart.obj"
+"./simple_drivers/simple_udma.obj"
+"../tm4c123gh6pm.cmd"
+-llibc.a
+-l"/home/huannc/ti/TivaWare/driverlib/ccs/Debug/driverlib.lib"

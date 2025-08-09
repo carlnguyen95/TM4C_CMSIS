@@ -1,0 +1,12 @@
+[
+	{
+		"directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/TM4C_I2C_Driver_Build/Debug",
+		"command": "/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me -I/home/Dev/proj/SelfStudy/TM4C123G/workspaces/TM4C_I2C_Driver_Build -I/home/huannc/ti/TivaWare -I/home/huannc/ti/TivaWare/CMSIS_Drivers -I/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include --define=ccs=ccs --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency=main.d_raw  ../main.c",
+		"file": "../main.c"
+	},
+	{
+		"directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/TM4C_I2C_Driver_Build/Debug",
+		"command": "/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me -I/home/Dev/proj/SelfStudy/TM4C123G/workspaces/TM4C_I2C_Driver_Build -I/home/huannc/ti/TivaWare -I/home/huannc/ti/TivaWare/CMSIS_Drivers -I/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include --define=ccs=ccs --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency=main.d_raw  ../main.c",
+		"file": "../tm4c123gh6pm_startup_ccs.c"
+	},
+]

@@ -1,0 +1,38 @@
+Building file: "../main.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Basics" --include_path="/home/huannc/ti/TivaWare/simple_drivers" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="main.d_raw"  "../main.c"
+Finished building: "../main.c"
+ 
+Building file: "../tm4c123gh6pm_startup_ccs.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Basics" --include_path="/home/huannc/ti/TivaWare/simple_drivers" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="tm4c123gh6pm_startup_ccs.d_raw"  "../tm4c123gh6pm_startup_ccs.c"
+Finished building: "../tm4c123gh6pm_startup_ccs.c"
+ 
+Building file: "../simple_drivers/simple_gpio.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Basics" --include_path="/home/huannc/ti/TivaWare/simple_drivers" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="simple_drivers/simple_gpio.d_raw" --obj_directory="simple_drivers"  "../simple_drivers/simple_gpio.c"
+Finished building: "../simple_drivers/simple_gpio.c"
+ 
+Building file: "../simple_drivers/simple_interrupt.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Basics" --include_path="/home/huannc/ti/TivaWare/simple_drivers" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="simple_drivers/simple_interrupt.d_raw" --obj_directory="simple_drivers"  "../simple_drivers/simple_interrupt.c"
+Finished building: "../simple_drivers/simple_interrupt.c"
+ 
+Building file: "../simple_drivers/simple_uart.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Basics" --include_path="/home/huannc/ti/TivaWare/simple_drivers" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="simple_drivers/simple_uart.d_raw" --obj_directory="simple_drivers"  "../simple_drivers/simple_uart.c"
+Finished building: "../simple_drivers/simple_uart.c"
+ 
+Building file: "../simple_drivers/simple_udma.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Basics" --include_path="/home/huannc/ti/TivaWare/simple_drivers" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="simple_drivers/simple_udma.d_raw" --obj_directory="simple_drivers"  "../simple_drivers/simple_udma.c"
+Finished building: "../simple_drivers/simple_udma.c"
+ 
+Building target: "CMSIS_DMA_Basics.out"
+Invoking: Arm Linker
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"CMSIS_DMA_Basics.map" --heap_size=0 --stack_size=512 -i"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/lib" -i"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="CMSIS_DMA_Basics_linkInfo.xml" --rom_model -o "CMSIS_DMA_Basics.out" "./main.obj" "./tm4c123gh6pm_startup_ccs.obj" "./simple_drivers/simple_gpio.obj" "./simple_drivers/simple_interrupt.obj" "./simple_drivers/simple_uart.obj" "./simple_drivers/simple_udma.obj" "../tm4c123gh6pm.cmd"  -llibc.a -l"/home/huannc/ti/TivaWare/driverlib/ccs/Debug/driverlib.lib" 
+<Linking>
+Finished building target: "CMSIS_DMA_Basics.out"
+ 
+## Building [make]...
+

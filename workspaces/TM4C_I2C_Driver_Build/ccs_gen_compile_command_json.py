@@ -1,0 +1,1 @@
+../../ccs_gen_compile_command_json.py

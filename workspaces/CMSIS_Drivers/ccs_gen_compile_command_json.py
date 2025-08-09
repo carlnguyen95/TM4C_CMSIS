@@ -1,0 +1,1 @@
+/home/Dev/proj/SelfStudy/TM4C123G/ccs_gen_compile_command_json.py

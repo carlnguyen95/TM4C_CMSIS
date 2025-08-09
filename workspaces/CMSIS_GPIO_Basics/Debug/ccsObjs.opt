@@ -1,0 +1,7 @@
+"./main.obj"
+"./startup_ccs.obj"
+"../simple_drivers/simple_drivers/simple_gpio.obj"
+"./simple_drivers/simple_gpio.obj"
+"../tm4c123gh6pm.cmd"
+-llibc.a
+-l"/home/huannc/ti/TivaWare/driverlib/ccs/Debug/driverlib.lib"

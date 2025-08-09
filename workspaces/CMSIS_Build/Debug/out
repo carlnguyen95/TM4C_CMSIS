@@ -1,0 +1,36 @@
+Building file: "../main.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="main.d_raw"  "../main.c"
+Finished building: "../main.c"
+ 
+Building file: "../tm4c123gh6pm_startup_ccs.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="tm4c123gh6pm_startup_ccs.d_raw"  "../tm4c123gh6pm_startup_ccs.c"
+Finished building: "../tm4c123gh6pm_startup_ccs.c"
+ 
+Building file: "../CMSIS_Drivers/Driver_GPIO.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="CMSIS_Drivers/Driver_GPIO.d_raw" --obj_directory="CMSIS_Drivers"  "../CMSIS_Drivers/Driver_GPIO.c"
+Finished building: "../CMSIS_Drivers/Driver_GPIO.c"
+ 
+Building file: "../CMSIS_Drivers/Driver_Interrupt.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="CMSIS_Drivers/Driver_Interrupt.d_raw" --obj_directory="CMSIS_Drivers"  "../CMSIS_Drivers/Driver_Interrupt.c"
+Finished building: "../CMSIS_Drivers/Driver_Interrupt.c"
+ 
+Building file: "../CMSIS_Drivers/Driver_UART.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="CMSIS_Drivers/Driver_UART.d_raw" --obj_directory="CMSIS_Drivers"  "../CMSIS_Drivers/Driver_UART.c"
+Finished building: "../CMSIS_Drivers/Driver_UART.c"
+ 
+Building file: "../CMSIS_Drivers/Driver_UDMA.c"
+Invoking: Arm Compiler
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build" --include_path="/home/huannc/ti/TivaWare" --include_path="/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers" --include_path="/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="CMSIS_Drivers/Driver_UDMA.d_raw" --obj_directory="CMSIS_Drivers"  "../CMSIS_Drivers/Driver_UDMA.c"
+Finished building: "../CMSIS_Drivers/Driver_UDMA.c"
+ 
+Building target: "CMSIS_Build.out"
+Invoking: Arm Linker
+"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C123GH6PM -g --gcc --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"CMSIS_Build.map" --heap_size=0 --stack_size=512 -i"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/lib" -i"/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="CMSIS_Build_linkInfo.xml" --rom_model -o "CMSIS_Build.out" "./main.obj" "./tm4c123gh6pm_startup_ccs.obj" "./CMSIS_Drivers/Driver_GPIO.obj" "./CMSIS_Drivers/Driver_Interrupt.obj" "./CMSIS_Drivers/Driver_UART.obj" "./CMSIS_Drivers/Driver_UDMA.obj" "../tm4c123gh6pm.cmd"  -llibc.a -l"/home/huannc/ti/TivaWare/driverlib/ccs/Debug/driverlib.lib" 
+<Linking>
+Finished building target: "CMSIS_Build.out"
+ 

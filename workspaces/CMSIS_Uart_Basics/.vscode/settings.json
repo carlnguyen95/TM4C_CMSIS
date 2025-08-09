@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "uart.h": "c",
+    "sysctl.h": "c",
+    "pin_map.h": "c",
+    "simple_gpio.h": "c"
+  }
+}

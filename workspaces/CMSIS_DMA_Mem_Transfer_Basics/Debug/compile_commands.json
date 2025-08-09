@@ -1,0 +1,90 @@
+[
+ {
+  "directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Mem_Transfer_Basics/Debug",
+  "arguments": [
+   "--gcc",
+   "--diag_warning=225",
+   "--diag_wrap=off",
+   "--display_error_number",
+   "--abi=eabi",
+   "--preproc_with_compile",
+   "--preproc_dependency=main.d_raw",
+   "../main.c"
+  ],
+  "file": "../main.c"
+ },
+ {
+  "directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Mem_Transfer_Basics/Debug",
+  "arguments": [
+   "--gcc",
+   "--diag_warning=225",
+   "--diag_wrap=off",
+   "--display_error_number",
+   "--abi=eabi",
+   "--preproc_with_compile",
+   "--preproc_dependency=tm4c123gh6pm_startup_ccs.d_raw",
+   "../tm4c123gh6pm_startup_ccs.c"
+  ],
+  "file": "../tm4c123gh6pm_startup_ccs.c"
+ },
+ {
+  "directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Mem_Transfer_Basics/Debug",
+  "arguments": [
+   "--gcc",
+   "--diag_warning=225",
+   "--diag_wrap=off",
+   "--display_error_number",
+   "--abi=eabi",
+   "--preproc_with_compile",
+   "--preproc_dependency=simple_drivers/simple_gpio.d_raw",
+   "--obj_directory=simple_drivers",
+   "../simple_drivers/simple_gpio.c"
+  ],
+  "file": "../simple_drivers/simple_gpio.c"
+ },
+ {
+  "directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Mem_Transfer_Basics/Debug",
+  "arguments": [
+   "--gcc",
+   "--diag_warning=225",
+   "--diag_wrap=off",
+   "--display_error_number",
+   "--abi=eabi",
+   "--preproc_with_compile",
+   "--preproc_dependency=simple_drivers/simple_interrupt.d_raw",
+   "--obj_directory=simple_drivers",
+   "../simple_drivers/simple_interrupt.c"
+  ],
+  "file": "../simple_drivers/simple_interrupt.c"
+ },
+ {
+  "directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Mem_Transfer_Basics/Debug",
+  "arguments": [
+   "--gcc",
+   "--diag_warning=225",
+   "--diag_wrap=off",
+   "--display_error_number",
+   "--abi=eabi",
+   "--preproc_with_compile",
+   "--preproc_dependency=simple_drivers/simple_uart.d_raw",
+   "--obj_directory=simple_drivers",
+   "../simple_drivers/simple_uart.c"
+  ],
+  "file": "../simple_drivers/simple_uart.c"
+ },
+ {
+  "directory": "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_DMA_Mem_Transfer_Basics/Debug",
+  "arguments": [
+   "--gcc",
+   "--diag_warning=225",
+   "--diag_wrap=off",
+   "--display_error_number",
+   "--abi=eabi",
+   "--preproc_with_compile",
+   "--preproc_dependency=simple_drivers/simple_udma.d_raw",
+   "--obj_directory=simple_drivers",
+   "../simple_drivers/simple_udma.c"
+  ],
+  "file": "../simple_drivers/simple_udma.c"
+ }
+]

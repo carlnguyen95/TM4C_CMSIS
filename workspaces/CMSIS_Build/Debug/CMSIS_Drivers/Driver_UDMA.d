@@ -1,0 +1,54 @@
+# FIXED
+
+CMSIS_Drivers/Driver_UDMA.obj: ../CMSIS_Drivers/Driver_UDMA.c
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/stdbool.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/_ti_config.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/linkage.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/stdint.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/_stdint40.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/stdint.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/cdefs.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/_types.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/machine/_types.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/machine/_stdint.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/_stdint.h
+CMSIS_Drivers/Driver_UDMA.obj: ../CMSIS_Drivers/include/Driver_Interrupt.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers/include/peripheral_struct.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/huannc/ti/TivaWare/inc/hw_memmap.h
+CMSIS_Drivers/Driver_UDMA.obj: ../CMSIS_Drivers/include/Driver_UDMA.h
+CMSIS_Drivers/Driver_UDMA.obj: /home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers/include/uDMA_struct.h
+
+../CMSIS_Drivers/Driver_UDMA.c:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/stdbool.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/_ti_config.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/linkage.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/stdint.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/_stdint40.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/stdint.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/cdefs.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/_types.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/machine/_types.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/machine/_stdint.h:
+
+/home/huannc/ti/ccs1281/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include/sys/_stdint.h:
+
+../CMSIS_Drivers/include/Driver_Interrupt.h:
+
+/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers/include/peripheral_struct.h:
+
+/home/huannc/ti/TivaWare/inc/hw_memmap.h:
+
+../CMSIS_Drivers/include/Driver_UDMA.h:
+
+/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers/include/uDMA_struct.h:
+

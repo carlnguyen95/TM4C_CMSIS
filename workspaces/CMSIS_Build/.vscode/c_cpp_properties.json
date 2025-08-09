@@ -1,0 +1,50 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+  "configurations": [
+    {
+      "name": "PlatformIO",
+      "includePath": [
+        "/home/huannc/ti/TivaWare",
+        "/home/Dev/proj/SelfStudy/TM4C123G/workspaces/CMSIS_Build/CMSIS_Drivers",
+        "/home/huannc/ti/TivaWare/simple_drivers",
+        "/home/huannc/.platformio/packages/framework-libopencm3",
+        "/home/huannc/.platformio/packages/framework-libopencm3/include",
+        ""
+      ],
+      "browse": {
+        "limitSymbolsToIncludedHeaders": true,
+        "path": [
+          "/home/huannc/.platformio/packages/framework-libopencm3",
+          "/home/huannc/.platformio/packages/framework-libopencm3/include",
+          ""
+        ]
+      },
+      "defines": [
+        "F_CPU=80000000L",
+        "PLATFORMIO=60116",
+        "ENERGIA_ARCH_TIVAC",
+        "ENERGIA_EK_TM4C123GXL",
+        "LM4F",
+        "F_CPU=80000000L",
+        ""
+      ],
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++11",
+      "compilerPath": "/home/huannc/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gcc",
+      "compilerArgs": [
+        "-mthumb",
+        "-mcpu=cortex-m4",
+        "-mthumb",
+        "-mcpu=cortex-m4",
+        "-mfloat-abi=hard",
+        "-mfpu=fpv4-sp-d16",
+        ""
+      ]
+    }
+  ],
+  "version": 4
+}
